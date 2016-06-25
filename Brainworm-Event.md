@@ -1,5 +1,6 @@
 ## Done so far
-Worms spread properly
+Worms spread properly.
+
 Added a scientific way to resolve the event by letting your scientist try and cure infected pops. When failing a pop dies, when succeeding all further cures will completely cure the planet the project is researched on.
 
 The research project will eventually succeed after a number of failed attempts.
